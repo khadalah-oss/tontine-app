@@ -1,0 +1,15 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\MembreController;
+use App\Http\Controllers\TontineController;
+use App\Http\Controllers\CotisationController;
+use App\Http\Controllers\TourController;
+
+Route::get('/', function () {
+    return redirect()->route('membres.index');
+});
+
+Route::resource('membres', MembreController::class);
+Route::resource('tontines', TontineController::class);
+Route::resour
